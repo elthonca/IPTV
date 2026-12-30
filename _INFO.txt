@@ -1,3 +1,4 @@
+# Channels finder
 https://www.free-codecs.com/app/iptv-finder/
 
 Novos:
@@ -31,4 +32,3 @@ https://meuguia.tv/programacao/categoria/Aberta
 https://github.com/limaalef/BrazilTVEPG
 
 https://github.com/elthonca/IPTV/raw/refs/heads/main/iptv-curated-list.m3u
-
